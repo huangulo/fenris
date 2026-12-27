@@ -151,6 +151,8 @@ export interface Config {
     max_calls_per_hour: number;
     batch_window_ms: number;   // how long to wait before summarising a batch
     cooldown_per_server_ms: number;
+    /** Sent only when set. GPT-6 models reason at "medium" without it. */
+    reasoning_effort?: string;
   };
   daily_digest?: {
     enabled: boolean;

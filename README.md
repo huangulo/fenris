@@ -191,7 +191,7 @@ predictions:
 ai:
   enabled: false
   openai_api_key: ""              # only needed for AI incident summaries
-  model: "gpt-4o-mini"
+  model: "gpt-6-luna"
 
 wazuh:
   enabled: false
