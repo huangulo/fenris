@@ -117,9 +117,10 @@ anomaly_detection:
 ai:
   enabled: false
   provider: "openai"
-  api_url: "https://api.openai.com/v1/chat/completions"
+  api_url: "https://api.openai.com/v1/chat/completions"  # e.g. https://openrouter.ai/api/v1/chat/completions with model openai/gpt-6-luna
   api_key: ""               # Your OpenAI API key (sk-...)
-  model: "gpt-4o-mini"
+  model: "gpt-6-luna"
+  reasoning_effort: "low"   # Only for models that support it; remove the line otherwise
   max_calls_per_hour: 10
   batch_window_ms: 120000   # Wait 2 min to batch alerts before summarising
   cooldown_per_server_ms: 900000  # 15 min between summaries per server

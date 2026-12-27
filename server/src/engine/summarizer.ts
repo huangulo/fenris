@@ -166,7 +166,8 @@ export class Summarizer {
     }
 
     const body = {
-      model: this.cfg.model ?? 'gpt-4o-mini',
+      model: this.cfg.model ?? 'gpt-6-luna',
+      ...(this.cfg.reasoning_effort ? { reasoning_effort: this.cfg.reasoning_effort } : {}),
       messages: [
         {
           role: 'system',
